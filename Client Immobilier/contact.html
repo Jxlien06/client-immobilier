@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Le Domaine</title>
+    <meta name="description" content="Contactez Le Domaine pour toute demande d’information, séjour, privatisation ou événement sur mesure.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Le Domaine<span>.</span></div>
+        <div class="nav-links">
+            <a href="index.html">Accueil</a>
+            <a href="biens.html">Nos Biens</a>
+            <a href="chateau.html">Le Château</a>
+            <a href="histoire.html">Notre Histoire</a>
+            <a href="contact.html" class="active">Contact</a>
+        </div>
+    </nav>
+
+    <main class="page-content">
+
+        <section class="hero contact-hero" style="background-image: url('https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1920&q=80');">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <p class="hero-subtitle">Prenons contact</p>
+                <h1>Parlons de votre séjour ou de votre projet</h1>
+                <p class="hero-text">
+                    Demande d’information, réservation, privatisation ou événement sur mesure :
+                    notre équipe vous répond avec attention et discrétion.
+                </p>
+            </div>
+        </section>
+
+        <section class="section contact-page">
+            <div class="container">
+
+                <div class="section-heading contact-heading">
+                    <p class="section-kicker">Nous écrire</p>
+                    <h2>Un accompagnement personnalisé</h2>
+                    <p class="contact-intro">
+                        Chaque demande est étudiée avec soin afin de vous proposer une réponse adaptée,
+                        qu’il s’agisse d’un séjour, d’une location, d’une privatisation ou d’un événement au Domaine.
+                    </p>
+                </div>
+
+                <div class="contact-grid">
+
+                    <div class="contact-form-wrap">
+                        <form action="#" method="POST" class="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="nom">Nom complet</label>
+                                    <input type="text" id="nom" name="nom" required placeholder="Votre nom complet">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email">Adresse email</label>
+                                    <input type="email" id="email" name="email" required placeholder="votre@email.com">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="telephone">Téléphone</label>
+                                    <input type="tel" id="telephone" name="telephone" placeholder="+33 6 00 00 00 00">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="sujet">Sujet de votre demande</label>
+                                    <select id="sujet" name="sujet">
+                                        <option value="Information Bien">Information sur un bien</option>
+                                        <option value="Privatisation">Privatisation du Château</option>
+                                        <option value="Evenement">Événement sur mesure</option>
+                                        <option value="Autre">Autre demande</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Votre message</label>
+                                <textarea id="message" name="message" required placeholder="Décrivez votre demande, vos dates souhaitées ou les informations dont vous avez besoin."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn contact-submit-btn">Envoyer la demande</button>
+                        </form>
+                    </div>
+
+                    <aside class="contact-info-card">
+                        <p class="section-kicker">Nos coordonnées</p>
+                        <h3>Nous sommes à votre écoute</h3>
+
+                        <div class="contact-info-list">
+                            <div class="contact-info-item">
+                                <span>Téléphone</span>
+                                <strong>+33 1 23 45 67 89</strong>
+                            </div>
+
+                            <div class="contact-info-item">
+                                <span>Email</span>
+                                <strong>contact@ledomaine.com</strong>
+                            </div>
+
+                            <div class="contact-info-item">
+                                <span>Adresse</span>
+                                <strong>1 Route du Château, 75000 Paris, France</strong>
+                            </div>
+                        </div>
+
+                        <div class="contact-note">
+                            <p>
+                                Nous répondons généralement sous 24 à 48 heures ouvrées.
+                                Pour les demandes de privatisation ou d’événement, une réponse personnalisée vous sera adressée.
+                            </p>
+                        </div>
+
+                        <div class="contact-map">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.9914406081493!2d2.292292615674474!3d48.85837360866272!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e2964e34e2d%3A0x8ddca9ee380ef7e0!2sTour%20Eiffel!5e0!3m2!1sfr!2sfr!4v1645000000000!5m2!1sfr!2sfr" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </aside>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="signature section">
+            <div class="container signature-box">
+                <p class="section-kicker">Disponibilité & discrétion</p>
+                <h2>Chaque demande mérite une réponse attentive</h2>
+                <p>
+                    Que vous prépariez un séjour, une réception ou une simple demande d’information,
+                    nous prenons le temps de vous orienter vers la solution la plus adaptée.
+                </p>
+                <a href="biens.html" class="btn btn-dark">Découvrir nos biens</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div>
+                <div class="logo footer-logo">Le Domaine<span>.</span></div>
+                <p>Propriétés de caractère & lieux d’exception.</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Accueil</a>
+                <a href="biens.html">Nos Biens</a>
+                <a href="chateau.html">Le Château</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+        <p class="footer-copy">&copy; 2026 Le Domaine. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
